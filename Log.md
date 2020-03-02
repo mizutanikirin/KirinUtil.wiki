@@ -4,7 +4,7 @@ EditorのConsoleに表示される内容をNGUIのtextに表示可能、htmlと�
 
 ### 使い方
 `Inspector > Util > Basic`のLogボタンを押すとUtilのあるGameObjectにLogが追加されます。
-設定は以下を見てください。
+Inspectorでの設定は以下を見てください。
 - `LogText` Textを設定します。
 - `SaveDir` Application.dataPathからのパスを指定します。
 - `SaveOn` TrueにするとSaveDirで指定した場所にhtml形式でログを保存します。
