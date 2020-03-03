@@ -2,7 +2,7 @@
 Utilを使うと計算を簡略化や位置の変更などする関数が使えます。
 
 # 使い方
-[Kirinutil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
+[KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
 
 例:BasicSetting(bool _cursor)を使う場合
 ```
