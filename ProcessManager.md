@@ -3,7 +3,7 @@ ProcessManagerでは外部アプリを実行/終了制御ができる関数を�
 ※ Windowsのみ対応となります。
 
 # 使い方
-1. [Kirinutil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
+1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
 2. `Inspector > Util > Option`でProcessManagerボタンを押すとUtilのあるGameObject直下にProcessManagerが追加されます。
 
 コード例:Run(string path, bool workingDirectoryOn, bool minimize = false)を使う場合
