@@ -1,6 +1,6 @@
 # 概要
-InputField付きのSliderを簡単に導入できます。
-Sliderを移動させるとInputFieldのテキストが変わり、その逆もできます。
+InputField付きのSliderを簡単に導入できます。  
+Sliderを移動させるとInputFieldのテキストが変わり、その逆もできます。  
 ![InputSlider](https://user-images.githubusercontent.com/4795806/75758701-ca9d0180-5d77-11ea-9f40-957a6591c44b.png)
 
 # 使い方
