@@ -77,6 +77,7 @@ Inspectorで登録した吹き出しを作成します。
 using KirinUtil;
 
 public BalloonMessageManager balloon;
+public GameObject balloonParentObj;
 
 private void Start(){
   balloon.Create(balloonParentObj, 0);
@@ -95,8 +96,11 @@ private void Start(){
 using KirinUtil;
 
 public BalloonMessageManager balloon;
+public GameObject balloonParentObj;
 
 private void Start(){
+  balloon.Create(balloonParentObj, 0);
+  
   balloon.PlayAll(0);
 }
 ```
@@ -113,8 +117,12 @@ private void Start(){
 using KirinUtil;
 
 public BalloonMessageManager balloon;
+public GameObject balloonParentObj;
 
 private void Start(){
+  balloon.Create(balloonParentObj, 0);
+  balloon.PlayAll(0);
+  
   balloon.StopAll(0);
 }
 ```
@@ -135,8 +143,11 @@ private void Start(){
 using KirinUtil;
 
 public BalloonMessageManager balloon;
+public GameObject balloonParentObj;
 
 private void Start(){
+  balloon.Create(balloonParentObj, 0);
+  
   balloon.Play(0, 1);
 }
 ```
@@ -156,8 +167,12 @@ Play()で表示させた吹き出しを停止します。
 using KirinUtil;
 
 public BalloonMessageManager balloon;
+public GameObject balloonParentObj;
 
 private void Start(){
+  balloon.Create(balloonParentObj, 0);
+  balloon.Play(0, 1);
+  
   balloon.Stop(0, 1);
 }
 ```
