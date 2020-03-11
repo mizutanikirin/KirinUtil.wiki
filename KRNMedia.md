@@ -194,7 +194,7 @@ private void Start(){
 }
 ```
 
-### void CloneGameObject(GameObject obj, GameObject parentObj) 
+### void CloneGameObject(GameObject obj, GameObject parentObj, string name = "")
 指定した親GameObjectに指定したGameObjectをコピーします。
 ```  
   obj:
@@ -202,6 +202,9 @@ private void Start(){
   
   parentObj:
     親GameObjectを指定します。
+  
+  name:
+    新しくできたGameObjectの名前を指定します。
 ```
 
 ```
