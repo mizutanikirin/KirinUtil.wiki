@@ -5,6 +5,6 @@ UDPの受信ができます。
 # 使い方
 ### 導入方法
 1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
-2. `Inspector > Util > Option`のUDPReceiveManagerボタンを押すとUtilのあるGameObjectにUDPReceiveManagerが追加されます。
+2. `Inspector > Util > Option`のUDPReceiveManagerボタンを押すとUtilのあるGameObjectにudpManager(GameObject)が追加されそこにUDPReceiveManagerが追加されます。
 3. Inspectorのportでポート番号を指定します。
 4. InspectorのUDPReceivedEvent(string)に受信したときに実行したい関数を指定します。
