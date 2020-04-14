@@ -26,8 +26,6 @@ GameObjectの作成、フェードなどGameObjectに関する関数を主にま
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject nowObj;
 public GameObject nextObj;
 
@@ -56,8 +54,6 @@ GameObjectをフェードインさせます。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -85,8 +81,6 @@ GameObjectをフェードインさせます。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -116,8 +110,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject inObj;
 public GameObject outObj;
 
@@ -151,8 +143,6 @@ GameObject(uGUI)をフェードインします。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -185,8 +175,6 @@ GameObject(uGUI)をフェードアウトします。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -209,8 +197,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 public GameObject parentObj;
 
@@ -231,8 +217,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 public Camera camera;
 
@@ -246,8 +230,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject parentObj;
 
 private void Start(){
@@ -259,8 +241,6 @@ private void Start(){
 指定した親GameObjectに入っている指定の文字が入っている子GameObjectをList<GameObject>にして返します。
 ```
 // Example
-using KirinUtil;
-
 public GameObject parentObj;
 
 private void Start(){
@@ -272,8 +252,6 @@ private void Start(){
 指定した親GameObject直下の子GameObjectをList<GameObject>にして返します。
 ```
 // Example
-using KirinUtil;
-
 public GameObject parentObj;
 
 private void Start(){
@@ -285,8 +263,6 @@ private void Start(){
 指定した親GameObject直下の指定の文字が入っている子GameObjectをList<GameObject>にして返します。
 ```
 // Example
-using KirinUtil;
-
 public GameObject parentObj;
 
 private void Start(){
@@ -307,8 +283,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject parentObj;
 
 private void Start(){
@@ -329,8 +303,6 @@ GameObjectを透過させます。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -351,8 +323,6 @@ parentObjに入っている子GameObjectを全て透過させます。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject parentObj;
 
 private void Start(){
@@ -372,8 +342,6 @@ GameObjectのマテリアルのTextureの明るさを変更できます。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -386,8 +354,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -400,8 +366,6 @@ GameObjectのパスを返します。
 
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -420,8 +384,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -453,8 +415,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject prefabObj;
 public GameObject parentObj;
 
@@ -487,8 +447,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject prefabObj;
 public GameObject parentObj;
 
@@ -508,8 +466,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -545,8 +501,6 @@ GameObject(uGUI)がフェードイン+少し移動しながら表示/非表示�
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -607,8 +561,6 @@ Buttonをsizeの大きさに変えます。
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -620,8 +572,6 @@ private void Start(){
 MoveHorizon()で動いているGameObjectを止めます。
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -659,8 +609,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -672,8 +620,6 @@ private void Start(){
 MoveVertical()で動いているGameObjectを止めます。
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -711,8 +657,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -724,8 +668,6 @@ private void Start(){
 MoveRandom()で動いているGameObjectを止めます。
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -763,8 +705,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -776,8 +716,6 @@ private void Start(){
 MoveShuffle()で動いているGameObjectを止めます。
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -811,8 +749,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -824,8 +760,6 @@ private void Start(){
 MoveRotate()で動いているGameObjectを止めます。
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -859,8 +793,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
@@ -872,8 +804,6 @@ private void Start(){
 MoveScale()で動いているGameObjectを止めます。
 ```
 // Example
-using KirinUtil;
-
 public GameObject obj;
 
 private void Start(){
