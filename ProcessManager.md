@@ -8,8 +8,6 @@ ProcessManagerでは外部アプリを実行/終了制御ができる関数を�
 
 コード例:Run(string path, bool workingDirectoryOn, bool minimize = false)を使う場合
 ```
-using KirinUtil;
-
 public ProcessManager processManager;
 
 private void Start(){
