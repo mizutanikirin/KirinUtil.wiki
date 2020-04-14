@@ -5,7 +5,7 @@ uGUIで画像/動画のスライドを簡単に作ることができます。
 1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。(※MovieManagerを使うため[AVProVideo](https://assetstore.unity.com/packages/tools/video/avpro-video-56355)が必要です。)
 2. `Inspector > Util > Option`のSlideManagerボタンを押すとUtilのあるGameObject直下にSlideManagerが追加されます。
 3. InspectorでPrefabなど登録していきます。  
-![SlideManager](https://user-images.githubusercontent.com/4795806/75853826-35127800-5e32-11ea-8d44-22e9da50a12a.png)
+![SlideManager](https://user-images.githubusercontent.com/4795806/75853826-35127800-5e32-11ea-8d44-22e9da50a12a.png)  
 
 ```  
   imgaePrefab:
@@ -49,8 +49,6 @@ uGUIで画像/動画のスライドを簡単に作ることができます。
 Inspectorに登録されたスライドを作成します。
 ```
 // Example
-using KirinUtil;
-
 public SlideManager slide;
 
 private void Start(){
@@ -63,8 +61,6 @@ private void Start(){
 ※ スライドは複数同時に再生できません。
 ```
 // Example
-using KirinUtil;
-
 public SlideManager slide;
 
 private void Start(){
@@ -78,8 +74,6 @@ private void Start(){
 指定したIDのスライドを止めます。
 ```
 // Example
-using KirinUtil;
-
 public SlideManager slide;
 
 private void Start(){
