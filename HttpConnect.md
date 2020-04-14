@@ -23,8 +23,6 @@ Getを実行します。
 
 ```
 // Example
-using KirinUtil;
-
 public string url;
 
 private void Start(){
@@ -58,8 +56,6 @@ token付きのGetを実行します。
 
 ```
 // Example
-using KirinUtil;
-
 public string url;
 public string token;
 
@@ -95,8 +91,6 @@ token付きのGetを実行します。
 
 ```
 // Example
-using KirinUtil;
-
 public string url;
 
 private void Start(){
@@ -138,8 +132,6 @@ token付きのGetを実行します。
 
 ```
 // Example
-using KirinUtil;
-
 public string url;
 public string token;
 
@@ -202,8 +194,6 @@ if ($_FILES["file"]["error"] == UPLOAD_ERR_OK) {
 
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   // 
   HttpConnect.SendImage("http://example.com/upload.php", texture, "file", "test.png", HttpSuccess, HttpError);
