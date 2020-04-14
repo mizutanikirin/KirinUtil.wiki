@@ -6,8 +6,6 @@ Utilを使うと計算を簡略化や位置の変更などする関数が使え�
 
 例:BasicSetting(bool _cursor)を使う場合
 ```
-using KirinUtil;
-
 private void Start(){
   Util.BasicSetting(false);
 }
