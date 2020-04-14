@@ -52,8 +52,6 @@
 uiMoviesに登録された動画を読み込みます。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.LoadUIMovies();
 }
@@ -67,8 +65,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
 }
@@ -82,8 +78,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
   
@@ -99,8 +93,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
   
@@ -116,8 +108,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
   Util.movie.Pause(0);
@@ -134,8 +124,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
   
@@ -151,8 +139,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Rewind(0);
 }
@@ -169,8 +155,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Seek(0, 1.0f);
 }
@@ -184,8 +168,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
   
@@ -201,8 +183,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.movie.Play(0);
   
