@@ -17,8 +17,6 @@
 
 ```
 // Example
-using KirinUtil;
-
 public CountDown countDown;
 
 private void Start(){
@@ -38,8 +36,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public CountDown countDown;
 public Text text;
 
@@ -70,8 +66,6 @@ private void Start(){
 ```
 ```
 // Example
-using KirinUtil;
-
 public CountDown countDown;
 public Text text;
 
@@ -90,8 +84,6 @@ private void Start(){
 カウントダウンを進めます。
 ```
 // Example
-using KirinUtil;
-
 public CountDown countDown;
 public Text text;
 
