@@ -4,7 +4,8 @@ PrintManagerでは印刷関連の関数を使うことができます。
 
 # 使い方
 1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
-2. `Inspector > Util > Option`でPrintManagerボタンを押すとUtilのあるGameObject直下にPrintManagerが追加されます。
+2. `Inspector > Util > Option`でPrintManagerボタンを押すとUtilのあるGameObject直下にPrintManagerが追加されます。  
+3. このクラスを使うときは`using KirinUtil;`を書いてください。  
 
 ![PrintManager](https://user-images.githubusercontent.com/4795806/75661703-2486c400-5cb1-11ea-8f29-2ad2de3d460a.png)
 
