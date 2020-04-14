@@ -76,8 +76,6 @@ BGMは基本的にループ再生する音を鳴らすときに使います。
 Inspectorに登録されている音ファイル(BGM、SE)を読み込みます。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.sound.LoadSounds();
 }
@@ -87,8 +85,6 @@ private void Start(){
 BGM、SE全ての再生中の音を止めます。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.sound.AllStop();
 }
@@ -152,8 +148,6 @@ SEの音を再生します。
 ```
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.sound.PlaySE(0);
   float currntTime = Util.sound.GetCurrntTime(0);
@@ -233,8 +227,6 @@ LoadAndPlay()で指定したIDのファイルの読み込みが終わってい�
     LoadAndPlay()で登録したidを指定します。
 ```
 ```
-using KirinUtil;
-
 private void Start(){
   Util.sound.LoadAndPlay(Application.dataPath + "test.wav", 1.0f, "test");
   
