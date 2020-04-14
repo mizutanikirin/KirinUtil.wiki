@@ -74,8 +74,6 @@ Inspectorで登録した吹き出しを作成します。
 
 ```
 // Example
-using KirinUtil;
-
 public BalloonMessageManager balloon;
 public GameObject balloonParentObj;
 
@@ -93,8 +91,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public BalloonMessageManager balloon;
 public GameObject balloonParentObj;
 
@@ -114,8 +110,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public BalloonMessageManager balloon;
 public GameObject balloonParentObj;
 
@@ -140,8 +134,6 @@ private void Start(){
 
 ```
 // Example
-using KirinUtil;
-
 public BalloonMessageManager balloon;
 public GameObject balloonParentObj;
 
@@ -164,8 +156,6 @@ Play()で表示させた吹き出しを停止します。
 
 ```
 // Example
-using KirinUtil;
-
 public BalloonMessageManager balloon;
 public GameObject balloonParentObj;
 
