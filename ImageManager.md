@@ -105,8 +105,6 @@
 InspectorのImagesに登録された画像を読み込み、そのTextureをGameObjectに割り当てて行きます。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.image.LoadImages();
 }
@@ -117,8 +115,6 @@ private void Start(){
 InspectorのTextureFileNamesに登録された画像を読み込みます。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.image.LoadTexture2DList();
 }
@@ -134,8 +130,6 @@ private void Sample(){
 Inspectorに登録されたシーケンス画像を全て読み取りImageを作成します。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.image.LoadPlayImages();
 }
