@@ -3,6 +3,7 @@ KRNFileにはファイルを扱うときに簡略化できる関数を用意し�
 
 # 使い方
 [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
+このクラスを使うときは`using KirinUtil;`を書いてください。  
 
 例:OpenTextFile(string filePath)を使う場合
 ```
