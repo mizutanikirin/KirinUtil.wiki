@@ -4,11 +4,10 @@
 
 ### 使い方
 適当なGameObjectを作成し、`Inspector > Add Component > WindowSize`をして`WindowSize`を追加します。  
+このクラスを使うときは`using KirinUtil;`を書いてください。  
 以下サンプルコードです。
 
 ```
-using KirinUtil;
-
 public WindowSize windowSize;
 
 private void Start(){
