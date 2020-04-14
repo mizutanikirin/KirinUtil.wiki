@@ -10,8 +10,6 @@ PrintManagerでは印刷関連の関数を使うことができます。
 
 コード例:CaptureAndPrint(bool originAtMargins, bool onLandscape)を使う場合
 ```
-using KirinUtil;
-
 public PrintManager printManager;
 
 private void Start(){
