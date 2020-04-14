@@ -24,8 +24,6 @@ Timerを進めます。
 
 ```
 // Example
-using KirinUtil;
-
 private Timer timer;
 
 void Start(){
