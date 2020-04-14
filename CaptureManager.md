@@ -9,8 +9,6 @@
 コード例:Take(Camera targetCamera, string filePath, bool alpha, ImageFormat format = ImageFormat.PNG)を使う場合
 ```
 // Example
-using KirinUtil;
-
 public CaptureManager captureManager;
 public Camera targetCamera;
 
