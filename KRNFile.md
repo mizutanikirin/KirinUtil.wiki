@@ -6,8 +6,6 @@ KRNFileにはファイルを扱うときに簡略化できる関数を用意し�
 
 例:OpenTextFile(string filePath)を使う場合
 ```
-using KirinUtil;
-
 private void Start(){
   string data = Util.file.OpenTextFile("path");
 }
