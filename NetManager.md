@@ -12,8 +12,6 @@
 OSCStart()でOSC通信を始め、OSCSend()で送信をします。  
 それぞれの関数の詳細は「関数一覧」を御覧ください。
 ```
-using KirinUtil;
-
 private void Start(){
   Util.net.OSCStart("127.0.0.1", 6000, 7000);
 }
@@ -29,8 +27,6 @@ private void Update(){
 2. 適当なスクリプトにOSCStart()を書きます。
 3. InspectorのOscReceiveEventに関数を登録するために実行される関数を書きます。2、3をまとめると以下のようになります。
 ```
-using KirinUtil;
-
 private void Start(){
   Util.net.OSCStart("127.0.0.1", 6000, 7000);
 }
@@ -51,8 +47,6 @@ public void OSCReceived(List<NetManager.OSCData> oscData) {
 実行しているマシンのローカルIPアドレスが取得します。
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.net.GetLocalIPAddress();
 }
@@ -73,8 +67,6 @@ OSC通信を開始します。
 
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.net.OSCStart("127.0.0.1", 6000, 7000);
 }
@@ -85,8 +77,6 @@ OSC通信を停止(Close)します。
 
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.net.OSCStart("127.0.0.1", 6000, 7000);
   
@@ -106,8 +96,6 @@ OSCをstringで送信します。
 
 ```
 // Example
-using KirinUtil;
-
 private void Start(){
   Util.net.OSCStart("127.0.0.1", 6000, 7000);
 }
