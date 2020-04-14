@@ -9,8 +9,6 @@ Editor上で`KirinUtil/Prefabs/inputSliderPrefab`をCanvasに入れるだけで�
 
 ```
 // Example
-using KirinUtil;
-
 public InputSlider inputSlider;
 
 void Update(){
