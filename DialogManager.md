@@ -58,8 +58,6 @@ uGUIでダイアログを作ることができます。 メッセージのみ、
 
 ```
 // Example
-using KirinUtil;
-
 public DialogManager dialog;
 
 private void Start(){
