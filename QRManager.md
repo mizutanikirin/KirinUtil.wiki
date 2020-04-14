@@ -11,8 +11,6 @@ QRコードの生成/読み取りができます。
 QRコードが表示されているTexture2Dを読み取りその内容を返します。
 ```
 // Example
-using KirinUtil;
-
 public QRManager qrManager;
 public Texture2D texture;
 
@@ -36,8 +34,6 @@ QRコードを作成しImageに表示させます。
 
 ```
 // Example
-using KirinUtil;
-
 public QRManager qrManager;
 public Image qrCodeImage;
 
@@ -64,8 +60,6 @@ QRコードを作成し保存します。
 
 ```
 // Example
-using KirinUtil;
-
 public QRManager qrManager;
 public Image qrCodeImage;
 
