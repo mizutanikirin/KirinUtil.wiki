@@ -9,8 +9,6 @@ UDPの送信ができます。
 
 ```
 // Example
-using KirinUtil;
-
 public UDPSendManager uDPSenderManager;
 
 void Start () {
