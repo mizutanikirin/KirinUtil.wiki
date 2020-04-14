@@ -4,7 +4,8 @@ EditorのConsoleに表示される内容をuGUIのTextに表示可能、htmlと�
 
 ### 使い方
 1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
-2. `Inspector > Util > Basic`のLogボタンを押すとUtilのあるGameObjectにLogが追加されます。
+2. `Inspector > Util > Basic`のLogボタンを押すとUtilのあるGameObjectにLogが追加されます。  
+3. このクラスを使うときは`using KirinUtil;`を書いてください。  
   
 Logが追加されたあとは以下のInspectorで設定をするとあとは何もしなくても自動的にTextに表示されたり、htmlとして保存されます。
 ※LogTextがnoneでSaveOnがoffの場合はログ機能は使えません。
