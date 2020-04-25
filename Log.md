@@ -29,3 +29,5 @@ Logが追加されたあとは以下のInspectorで設定をするとあとは�
   ViewInRect:
     TrueにするとLogTextのサイズ内に最新ログだけが表示されるようになります。
 ```
+![Log2](https://user-images.githubusercontent.com/4795806/80273674-5c3d4580-870f-11ea-9e1e-9a2a957d1222.png)
+![Log1](https://user-images.githubusercontent.com/4795806/80273694-8abb2080-870f-11ea-8e42-43062036c8aa.png)
