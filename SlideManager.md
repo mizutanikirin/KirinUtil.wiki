@@ -46,13 +46,17 @@ uGUIで画像/動画のスライドを簡単に作ることができます。
 
 # 関数一覧
 ### void Set()
-Inspectorに登録されたスライドを作成します。
+Inspectorに登録されたスライドを作成します。  
+※ Inspectorで動画を登録した場合Set()をした後にLoadUIMovies()を実行してください。
 ```
 // Example
 public SlideManager slide;
 
 private void Start(){
   slide.Set();
+
+  // 動画を登録した場合LoadUIMovies()する。
+  //Util.movie.LoadUIMovies();
 }
 ```
 
