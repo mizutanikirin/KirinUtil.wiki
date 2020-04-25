@@ -8,7 +8,8 @@ EditorのConsoleに表示される内容をuGUIのTextに表示可能、htmlと�
 3. このクラスを使うときは`using KirinUtil;`を書いてください。  
   
 Logが追加されたあとは以下のInspectorで設定をするとあとは何もしなくても自動的にTextに表示されたり、htmlとして保存されます。
-※LogTextがnoneでSaveOnがoffの場合はログ機能は使えません。
+※LogTextがnoneでSaveOnがoffの場合はログ機能は使えません。  
+※TextはRich Textでないとカラー表示ができません。
 
 ```  
   LogText:
