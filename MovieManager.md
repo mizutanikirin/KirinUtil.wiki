@@ -2,11 +2,13 @@
 外部動画の読み込み、動画の再生/停止などの関数をまとめたManagerです。
 
 # 使い方
-1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。(※MovieManagerを使うためには[AVProVideo](https://assetstore.unity.com/packages/tools/video/avpro-video-56355)が必要です。)
-2. `Inspector > Util > Basic`のMovieManagerボタンを押すとUtilのあるGameObject直下にMovieManagerが追加されます。
-3. Inspectorで画像ファイルパスなどを登録していきます。  
+1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。  
+2. MovieManagerが追加されてない場合`Menu > KirinUtil > Add Class > MovieManager`を選択して追加してください。    
+3. MovieManagerは[AVProVideo](https://assetstore.unity.com/packages/tools/video/avpro-video-56355)が必要です。プロジェクトに「AVProVideo」をインポートしてください。  
+4. `Inspector > Util > Basic`のMovieManagerボタンを押すとUtilのあるGameObject直下にMovieManagerが追加されます。
+5. Inspectorで画像ファイルパスなどを登録していきます。  
 ![MovieManager](https://user-images.githubusercontent.com/4795806/76396442-87b4dc80-63bc-11ea-84c6-ddf6c1a5b8a9.png)
-4. このクラスをコードで使うときは`using KirinUtil;`を書いてください。
+6. このクラスをコードで使うときは`using KirinUtil;`を書いてください。
 
 # Inspector説明
 ```  
