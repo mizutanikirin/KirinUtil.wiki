@@ -3,8 +3,10 @@ QRコードの生成/読み取りができます。
 
 # 使い方
 1. [KirinUtil](https://github.com/mizutanikirin/KirinUtil)が導入されていない場合導入作業をしてください。
-2. `Inspector > Util > Option`のQRManagerボタンを押すとUtilのあるGameObject直下にQRManagerが追加されます。
-3. このクラスを使うときは`using KirinUtil;`を書いてください。
+2. `Menu > KirinUtil > Add Class > QRManager`を選択して追加してください。  
+3. QRManagerは「Zxing」を使用しています。QRManagerを使う場合[ここからDL](https://github.com/micjahn/ZXing.Net/releases)して`zxing.unity.dll、zxing.unity.pdb、zxing.unity.xml`を`Assets/Plugins`に追加してください。  
+4. `Inspector > Util > Option`のQRManagerボタンを押すとUtilのあるGameObject直下にQRManagerが追加されます。
+5. このクラスを使うときは`using KirinUtil;`を書いてください。
 
 # 関数一覧
 ### string ReadQR(Texture2D texture)
