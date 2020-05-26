@@ -21,6 +21,10 @@
   
   soundDirPath:
     rootPathを基準に相対パスで音声ファイルの場所を指定します。
+  
+  awakeLoad:
+    True: Inspectorで登録した音をAwake()で読み込みます。
+    False: Inspectorで登録した音をAwake()で読み込みません。
 ```
 
 ### SE
