@@ -149,6 +149,16 @@ string num2 = Util.PointAlignment(0.1234f, 3);  // 0.123
 string num3 = Util.PointAlignment(0.05f, 1);    // 0.1
 ```
 
+### float PointRound(float num, int pointNum)
+指定した小数点何位を四捨五入します。
+※numが整数だった場合numを返します。
+```
+// Example
+float num1 = Util.PointRound(0.1f, 3);     // 0.1
+float num2 = Util.PointRound(0.1234f, 3);  // 0.123
+float num3 = Util.PointRound(0.05f, 1);    // 0.1
+```
+
 ### int FrameRateUpdate(float calcSpanTime = 1, Text fpsText = null)
 フレームレートが返ってきます。UGUIのTextを第2引数に指定するとTextで表示もできます。
 ※Update()にて使用してください。
@@ -271,6 +281,24 @@ GameObjectのlocalScaleをYのみ変更します。
 
 ### void ScaleZ(GameObject obj, float z)
 GameObjectのlocalScaleをZのみ変更します。
+
+### void RotationX(GameObject obj, float x)
+GameObjectのrotationをXのみ変更します。
+
+### void RotationY(GameObject obj, float y)
+GameObjectのrotationをYのみ変更します。
+
+### void RotationZ(GameObject obj, float z)
+GameObjectのrotationをZのみ変更します。
+
+### void LocalRotationX(GameObject obj, float x)
+GameObjectのlocalRotationをXのみ変更します。
+
+### void LocalRotationY(GameObject obj, float y)
+GameObjectのlocalRotationをYのみ変更します。
+
+### void LocalRotationZ(GameObject obj, float z)
+GameObjectのlocalRotationをZのみ変更します。
 
 ### string GetLineText(string str)
 string中にある`<br>`をEnvironment.NewLineにして返します。
@@ -524,7 +552,6 @@ List<GameObject>を指定した場所(localPosition)にX軸に等間隔で並べ
 
   posY:
     Y位置を指定します。
-    
 ```
 
 ### void EquidistantX(List<GameObject> objList, float startX, float endX)
@@ -539,10 +566,9 @@ List<GameObject>を指定した場所(localPosition)にX軸に等間隔で並べ
 
   endX:
     エリアの終わりのX位置を指定します。
-    
 ```
 
-### void EquidistantY(List<GameObject> objList, float startY, float endY, float posX)
+### void EquidistantY(List<GameObject> objList, float startY, float endY, float posY)
 List<GameObject>を指定した場所(localPosition)にY軸に等間隔で並べます。
 ※ startYとendYの範囲で中央揃えで表示されます。
 ```
@@ -555,12 +581,11 @@ List<GameObject>を指定した場所(localPosition)にY軸に等間隔で並べ
   endY:
     エリアの終わりのY位置を指定します。
 
-  posX:
-    X位置を指定します。
-    
+  posY:
+    Y位置を指定します。
 ```
 
-###  void EquidistantX(List<GameObject> objList, float startX, float endX)
+###  void EquidistantY(List<GameObject> objList, float startY, float endY)
 List<GameObject>を指定した場所(localPosition)にY軸に等間隔で並べます。
 ※ startYとendYの範囲で中央揃えで表示されます。
 ```
@@ -572,5 +597,77 @@ List<GameObject>を指定した場所(localPosition)にY軸に等間隔で並べ
 
   endY:
     エリアの終わりのY位置を指定します。
-    
 ```
+
+###  Vector3 GetPosInFrontOfCamera(Camera camera, float distance, bool yFix, float yPos = 0)
+Cameraの前にGameObjectを表示させます。そのGameObjectの位置をVector3で返します。
+```
+  camera:
+    対象のカメラを指定します。
+
+  distance:
+    カメラからの距離を指定します。
+
+  yFix:
+    y軸を固定するかどうかを指定します。
+
+  yPos:
+    固定するy位置を指定します。(yFixがTrueのときのみ有効)
+```
+
+### void SetObjectInFrontOfCamera(Camera camera, GameObject targetObj, float distance, bool yFix, float yPos = 0, bool cameraDirectionOn = true, bool cameraDirectionXFixOn = false)
+Cameraの前にGameObjectを表示させます。
+```
+  camera:
+    対象のカメラを指定します。
+
+  distance:
+    カメラからの距離を指定します。
+
+  yFix:
+    y軸を固定するかどうかを指定します。
+
+  yPos:
+    固定するy位置を指定します。(yFixがTrueのときのみ有効)
+
+  cameraDirectionOn:
+    targetObjをカメラの方向に回転させるかどうか。
+
+  cameraDirectionXFixOn:
+    cameraDirectionXFixOn = Trueのときxの回転角度は0となります。(cameraDirectionOnがTrueのときのみ有効)
+```
+
+### LayoutChange(VerticalLayoutGroup layoutGroup)
+VerticalLayoutGroupの更新をします。
+```
+  layoutGroup:
+    対象のVerticalLayoutGroupを指定します。
+```
+
+### LayoutChange(HorizontalLayoutGroup layoutGroup)
+HorizontalLayoutGroupの更新をします。
+```
+  layoutGroup:
+    対象のHorizontalLayoutGroupを指定します。
+```
+
+### int TextLengthJPN(string message)
+文字列の長さをカウントをします。
+※日本語は2, 英数字は1としてカウントします。
+```
+// Example
+float num1 = Util.TextLengthJPN("あい1234");  // 8
+```
+
+### bool IsJPN(string message)
+文字列に日本語が入っているかどうかを返します。
+```
+// Example
+bool exist = Util.IsJPN("あい1234");  // True
+```
+
+### Vector3 GetLinePos(Vector3 nowPos, Vector3 targetPos, float distance)
+現在の位置(nowPos)から指定した距離(distance)だけターゲット(targetPos)の方向に移動した位置を返します。
+
+### Vector2 GetLinePos(Vector2 nowPos, Vector2 targetPos, float distance)
+現在の位置(nowPos)から指定した距離(distance)だけターゲット(targetPos)の方向に移動した位置を返します。
